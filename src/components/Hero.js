@@ -9,7 +9,7 @@ export default function Hero() {
         <h1>Full Stack Developer</h1>
         <p>
           B.Tech IT Student passionate about building modern web applications
-          using MERN stack, with experience in Frontend Development internship.
+          using MERN stack, with experience in Full Stack Developer internship.
         </p>
         <div className="hero-btns">
           <a href="#projects" className="btn-hero-primary">View Projects</a>

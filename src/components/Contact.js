@@ -21,7 +21,7 @@ export default function Contact() {
         <div className="contact-wrapper">
           <div className="contact-info">
             <h3>Let's work together!</h3>
-            <p>I’m currently working as a Frontend Developer and looking for full-time opportunities to begin my professional career and enhance my skills.</p>
+            <p>I’m currently working as a Full Stack Developer Intern and looking for full-time opportunities to begin my professional career and enhance my skills.</p>
             <div className="contact-links">
               <a href="mailto:karthika2002karthi@gmail.com" className="contact-link">
                 <span>📧</span><span>karthika2002karthi@gmail.com</span>
