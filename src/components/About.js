@@ -17,7 +17,7 @@ export default function About() {
           <p>
             I have strong foundational knowledge in Full-Stack development and DevOps,
             with hands-on experience building MERN stack applications. Currently working
-            as a Frontend Developer Intern (Dec 2025 – Present).
+            as a Full Stack Developer Intern (Dec 2025 - Mar 2026).
           </p>
           <div className="about-info">
             <div><span>📅 DOB:</span><span>25 March 2002</span></div>
