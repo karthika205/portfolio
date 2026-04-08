@@ -6,21 +6,21 @@ const projects = [
     title: 'Online Banking Management System',
     desc: 'A secure MERN stack app with JWT-based authentication, bcrypt password hashing, and role-based access control for managing users and transactions.',
     tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'JWT', 'bcrypt', 'RBAC'],
-    link: 'https://online-banking-management-system-sable.vercel.app/login',
+    link: 'https://github.com/karthika205/Online-Banking-Management-System',
   },
   {
     icon: '🌾',
     title: 'AI-Powered Crop & Soil Health Monitoring System',
     desc: 'Built a Python and Streamlit-based application for crop recommendation and plant disease detection using machine learning and deep learning, with multilingual and voice-enabled outputs for better accessibility.',
     tags: ['Python', 'Streamlit', 'Machine Learning', 'Deep Learning', 'TensorFlow'],
-    link: 'https://soil-crop-health-monitoring.onrender.com',
+    link: 'https://github.com/karthika205/Soil-Crop-Health-Monitoring',
   },
   {
     icon: '🍽️',
     title: 'Restaurant & Cafe Management System',
     desc: 'A MERN stack web app for table reservations, menu updates, and order tracking with real-time features and an admin dashboard.',
     tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Admin Dashboard'],
-    link: 'https://frontend-drab-beta-fosgj3ec5u.vercel.app',
+    link: 'https://github.com/karthika205/Restaurant-system',
   },
 ];
 
